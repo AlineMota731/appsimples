@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #1f2937;
+  padding: 20px;
+}
+
+.app {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.topo {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.topo h1 {
+  font-size: 2rem;
+  color: #b91c1c;
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.destaque {
+  text-align: center;
+  background: #fff7ed;
+  border: 2px solid #fdba74;
+}
+
+.botao-principal {
+  margin-top: 16px;
+  width: 100%;
+  padding: 18px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.botao-principal:hover {
+  background: #b91c1c;
+}
+
+.formulario h2,
+.resultado h2,
+.dicas h2,
+.destaque h2 {
+  margin-bottom: 14px;
+}
+
+.pergunta {
+  display: block;
+  margin-bottom: 18px;
+}
+
+.pergunta span {
+  display: block;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+select {
+  width: 100%;
+  padding: 14px;
+  font-size: 1.1rem;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+}
+
+.resultado p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  font-weight: bold;
+}
+
+.risco-baixo {
+  color: #166534;
+}
+
+.risco-medio {
+  color: #b45309;
+}
+
+.risco-alto {
+  color: #b91c1c;
+}
+
+.dicas ul {
+  padding-left: 22px;
+}
+
+.dicas li {
+  margin-bottom: 10px;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .topo h1 {
+    font-size: 1.7rem;
+  }
+
+  .subtitulo,
+  .pergunta span,
+  .resultado p,
+  .dicas li,
+  select,
+  .botao-principal {
+    font-size: 1rem;
+  }
+}

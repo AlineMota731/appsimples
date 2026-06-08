@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alerta de Golpe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topo">
+      <h1>Alerta de Golpe</h1>
+      <p class="subtitulo">Um app simples para ajudar idosos a identificar mensagens e ligações suspeitas.</p>
+    </header>
+
+    <section class="card destaque">
+      <h2>Antes de confiar</h2>
+      <p>Responda às perguntas abaixo.</p>
+      <button id="btnAnalisar" class="botao-principal">Verificar agora</button>
+    </section>
+
+    <section class="card formulario">
+      <h2>Perguntas rápidas</h2>
+
+      <label class="pergunta">
+        <span>A pessoa está pedindo urgência ou dizendo “faça agora”?</span>
+        <select id="urgencia">
+          <option value="0">Não</option>
+          <option value="2">Sim</option>
+        </select>
+      </label>
+
+      <label class="pergunta">
+        <span>Está pedindo Pix, cartão-presente, senha ou código?</span>
+        <select id="pagamento">
+          <option value="0">Não</option>
+          <option value="3">Sim</option>
+        </select>
+      </label>
+
+      <label class="pergunta">
+        <span>Está pedindo CPF, dados do banco ou foto de documento?</span>
+        <select id="dados">
+          <option value="0">Não</option>
+          <option value="2">Sim</option>
+        </select>
+      </label>
+
+      <label class="pergunta">
+        <span>Disse ser de banco, INSS, suporte técnico ou empresa conhecida?</span>
+        <select id="empresa">
+          <option value="0">Não</option>
+          <option value="2">Sim</option>
+        </select>
+      </label>
+
+      <label class="pergunta">
+        <span>Você recebeu isso sem esperar?</span>
+        <select id="inesperado">
+          <option value="0">Não</option>
+          <option value="1">Sim</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="card resultado" id="resultado">
+      <h2>Resultado</h2>
+      <p id="mensagemResultado">Selecione as respostas e toque em “Verificar agora”.</p>
+    </section>
+
+    <section class="card dicas">
+      <h2>O que fazer se parecer golpe</h2>
+      <ul>
+        <li>Não clique em links.</li>
+        <li>Não informe senhas ou códigos.</li>
+        <li>Não faça pagamento na hora.</li>
+        <li>Ligue para um familiar ou pessoa de confiança.</li>
+        <li>Confirme no número oficial da empresa.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
